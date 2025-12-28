@@ -1,6 +1,6 @@
 # Math Clash Kids
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/erkonder/math-clash-kids-edition)
 
 A full-stack Cloudflare Workers application featuring a modern React frontend with shadcn/ui components, powered by Durable Objects for stateful entities (Users, ChatBoards), and Hono for API routing. This template demonstrates multi-entity Durable Object storage with indexing for efficient listing and pagination.
 
@@ -117,7 +117,7 @@ export class GameEntity extends IndexedEntity<{ id: string; score: number }> {
    Update `wrangler.jsonc` and run `bunx wrangler deploy`.
 
 4. **One-Click Deploy**:
-   [cloudflarebutton]
+   [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/erkonder/math-clash-kids-edition)
 
 ## Customization
 
