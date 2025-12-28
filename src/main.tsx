@@ -11,18 +11,33 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { RouteErrorBoundary } from '@/components/RouteErrorBoundary';
 import '@/index.css'
-import { HomePage } from '@/pages/HomePage'
-
+import { LanguagePage } from '@/pages/LanguagePage';
+import { AuthPage } from '@/pages/AuthPage';
+import { DifficultyPage } from '@/pages/DifficultyPage';
+import { GamePage } from '@/pages/GamePage';
 const queryClient = new QueryClient();
-
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <HomePage />,
+    element: <LanguagePage />,
+    errorElement: <RouteErrorBoundary />,
+  },
+  {
+    path: "/auth",
+    element: <AuthPage />,
+    errorElement: <RouteErrorBoundary />,
+  },
+  {
+    path: "/difficulty",
+    element: <DifficultyPage />,
+    errorElement: <RouteErrorBoundary />,
+  },
+  {
+    path: "/game",
+    element: <GamePage />,
     errorElement: <RouteErrorBoundary />,
   },
 ]);
-
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>
@@ -32,4 +47,3 @@ createRoot(document.getElementById('root')!).render(
     </QueryClientProvider>
   </StrictMode>,
 )
-   
